@@ -249,11 +249,14 @@ Built by **[Nerual Dreming](https://t.me/nerual_dreming)** — founder of **[Art
 
 Hi! I'm Ilya ([Nerual Dreming](https://t.me/nerual_dreming)), and I build AI tools that anyone can run locally — for free, without cloud, without subscriptions. Your donation lets me focus on research and building new open-source projects instead of surviving. Thank you!
 
-**[All methods (Card / PayPal / Apple Pay)](https://dalink.to/nerual_dreming)** | **[Monthly on Boosty](https://boosty.to/neuro_art)**
-
-- **BTC:** `1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC`
-- **ETH (ERC20):** `0xb5db65adf478983186d4897ba92fe2c25c594a0c`
-- **USDT (TRC20):** `TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C`
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.md"><b>All the ways to support, with instructions</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">on the site</a>
+</p>
+<!-- donate:end -->
 
 ---
 
